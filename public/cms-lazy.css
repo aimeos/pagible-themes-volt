@@ -112,6 +112,19 @@ dialog.search .result-content b {
     border-radius: calc(var(--pico-border-radius) * 0.75);
 }
 
+dialog.search .search-status {
+    margin: 1rem 1rem 0;
+    padding: 0.5rem 1rem;
+    border-inline-start: 2px solid var(--pico-muted-border-color);
+    border-radius: 0 var(--pico-border-radius) var(--pico-border-radius) 0;
+    color: var(--pico-muted-color);
+    background: var(--pico-muted-background-color);
+}
+
+dialog.search .search-status:empty {
+    display: none;
+}
+
 dialog.search .load-more {
     background-color: var(--pico-contrast-inverse);
     color: var(--pico-contrast);
